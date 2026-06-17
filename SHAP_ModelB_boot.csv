@@ -1,0 +1,8 @@
+Feature,Mean_SHAP,CI_lo,CI_hi
+fossil_share,8.3312,7.254,9.6087
+energy_per_capita,1.8894,1.6878,2.0996
+coal_share,1.5044,1.322,1.7526
+population,0.7672,0.6351,0.8771
+elec_demand_pc,0.5361,0.4552,0.6534
+carbon_intensity,0.4784,0.3827,0.5823
+gdp_per_capita,0.4427,0.3874,0.4874

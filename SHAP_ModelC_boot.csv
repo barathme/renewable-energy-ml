@@ -1,0 +1,6 @@
+Feature,Mean_SHAP,CI_lo,CI_hi
+carbon_intensity,7.6787,6.778,8.3753
+energy_per_capita,3.2133,3.0223,3.5219
+elec_demand_pc,2.0029,1.4908,2.3561
+population,1.4001,1.2368,1.5506
+gdp_per_capita,0.8222,0.6886,0.9443

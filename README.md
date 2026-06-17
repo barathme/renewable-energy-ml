@@ -149,7 +149,7 @@ The following files are submitted as supplementary material to *Renewable Energy
 
 If you use this code or data, please cite:
 
-> [Author names]. (2025). Explainable Machine Learning for Predicting Renewable Energy Share Across 79 Nations. *Renewable Energy*. [DOI upon acceptance]
+> [BARADESWARAN A, PADMA PRIYA R]. (2025). Explainable Machine Learning for Predicting Renewable Energy Share Across 79 Nations. *Renewable Energy*. [DOI upon acceptance]
 
 And the underlying data:
 
